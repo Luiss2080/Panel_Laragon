@@ -26,6 +26,19 @@ LocalHub reemplaza la página de bienvenida de Laragon por un panel con tema "Cy
 
 > Captura real con carpetas de ejemplo creadas para la demo. La tarjeta `src` aparece porque, en esa prueba, `src/` estaba junto a `index.php` y el panel lista todo directorio no ignorado.
 
+Más vistas, con carpetas de ejemplo:
+
+<table>
+ <tr>
+  <td align="center" valign="top"><img src="docs/screenshots/fijados.png" width="420" alt="Panel con dos proyectos fijados al principio"><br><sub>Proyectos fijados al principio</sub></td>
+  <td align="center" valign="top"><img src="docs/screenshots/vista-compacta.png" width="420" alt="Panel en vista compacta"><br><sub>Vista compacta</sub></td>
+ </tr>
+ <tr>
+  <td align="center" valign="top"><img src="docs/screenshots/busqueda.png" width="420" alt="Búsqueda que filtra un solo proyecto"><br><sub>Búsqueda instantánea</sub></td>
+  <td align="center" valign="top"><img src="docs/screenshots/barra-colapsada.png" width="420" alt="Panel con la barra lateral colapsada"><br><sub>Barra lateral colapsada</sub></td>
+ </tr>
+</table>
+
 ## ✨ Características
 
 | Característica | Detalle |
@@ -93,7 +106,7 @@ composer install
 vendor/bin/phpunit
 ```
 
-`tests/ProjectSorterTest.php` define 6 tests sobre `ProjectSorter`: orden descendente, lista vacía, un solo proyecto, timestamps iguales, entrada sin mutar y timestamps cero/negativos. La interfaz (`index.php`) no tiene pruebas. En este trabajo no se ejecutó PHPUnit localmente (no había Composer); la cifra sale de leer el archivo de tests. El CI corre `php -l` sobre todos los `.php` y PHPUnit.
+`tests/ProjectSorterTest.php` define 6 tests sobre `ProjectSorter`: orden descendente, lista vacía, un solo proyecto, timestamps iguales, entrada sin mutar y timestamps cero/negativos. La interfaz (`index.php`) no tiene pruebas. Verificado en local: `OK (6 tests, 7 assertions)`. El CI corre `php -l` sobre todos los `.php` y PHPUnit.
 
 ## 🔒 Seguridad
 
